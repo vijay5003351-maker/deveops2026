@@ -10,7 +10,7 @@ app.use(express.json());
 mongoose.connect('mongodb://localhost:27017/mern_demo', {
   useNewUrlParser: true,
   useUnifiedTopology: true,
-});
+}); 
 
 // Simple schema
 const ItemSchema = new mongoose.Schema({ name: String });
